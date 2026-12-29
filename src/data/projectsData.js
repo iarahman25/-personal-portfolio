@@ -1,0 +1,38 @@
+export const projectsData = [
+  {
+    id: 1,
+    title: 'E-Commerce Storefront',
+    description: 'A fully responsive online store with product catalog, shopping cart, and checkout functionality.',
+    image: 'https://via.placeholder.com/400x300?text=E-Commerce+Store',
+    technologies: ['React', 'JavaScript', 'CSS'],
+    liveDemo: 'https://example.com',
+    github: 'https://github.com',
+  },
+  {
+    id: 2,
+    title: 'Task Management App',
+    description: 'Productivity application for managing daily tasks with drag-and-drop, priorities, and due dates.',
+    image: 'https://via.placeholder.com/400x300?text=Task+Manager',
+    technologies: ['React', 'JavaScript', 'Tailwind CSS'],
+    liveDemo: 'https://example.com',
+    github: 'https://github.com',
+  },
+  {
+    id: 3,
+    title: 'Weather Dashboard',
+    description: 'Real-time weather application with location search, 5-day forecast, and interactive maps.',
+    image: 'https://via.placeholder.com/400x300?text=Weather+Dashboard',
+    technologies: ['JavaScript', 'CSS', 'API'],
+    liveDemo: 'https://example.com',
+    github: 'https://github.com',
+  },
+  {
+    id: 4,
+    title: 'Personal Blog Platform',
+    description: 'Content management system for bloggers with rich text editor, categories, and comment system.',
+    image: 'https://via.placeholder.com/400x300?text=Blog+Platform',
+    technologies: ['React', 'JavaScript', 'Tailwind CSS'],
+    liveDemo: 'https://example.com',
+    github: 'https://github.com',
+  },
+];

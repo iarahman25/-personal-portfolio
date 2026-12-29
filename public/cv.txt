@@ -1,0 +1,23 @@
+Abdur Rahman
+Frontend Developer
+Dhaka, Bangladesh
+abdur@example.com
+
+SUMMARY
+Passionate frontend developer building responsive, user-friendly web applications.
+
+SKILLS
+HTML, CSS, JavaScript, React.js, Tailwind CSS, Git & GitHub
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology
+
+PROJECTS
+- E-Commerce Storefront
+- Task Management App
+- Weather Dashboard
+- Personal Blog Platform
+
+CONTACT
+abdur@example.com
