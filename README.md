@@ -159,7 +159,7 @@ MIT License
 
 ## 👤 Author
 
-**Abdur Rahman** — Frontend Developer
+**Abdur Rahman** — Full Stack Developer
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+GitHub: [@iarahman25](https://github.com/iarahman25)
 - LinkedIn: [your-linkedin](https://linkedin.com/in/yourusername)
