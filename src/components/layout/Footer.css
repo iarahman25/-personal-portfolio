@@ -28,6 +28,32 @@
 .footer-social a {
   color: var(--text-secondary);
   transition: color 0.2s ease;
+  position: relative;
+}
+
+.footer-social a::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.4rem 0.8rem;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-color);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, visibility 0.2s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.footer-social a:hover::after {
+  opacity: 1;
+  visibility: visible;
 }
 
 .footer-social a:hover {

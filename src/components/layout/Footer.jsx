@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link, Mail, Phone } from 'lucide-react';
+import { Mail, ExternalLink, Globe } from 'lucide-react';
 import './Footer.css';
 
 const Footer = () => {
@@ -11,14 +11,14 @@ const Footer = () => {
         <div className="footer-content">
           <div className="footer-brand">Abdur Rahman</div>
           <div className="footer-social">
-            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-              <Link size={24} />
-            </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a href="mailto:iarahman25@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email" data-tooltip="iarahman25@gmail.com">
               <Mail size={24} />
             </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-              <Phone size={24} />
+            <a href="https://linkedin.com/in/abdurrahmanfullstack" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tooltip="linkedin.com/in/abdurrahmanfullstack">
+              <Globe size={24} />
+            </a>
+            <a href="https://github.com/iarahman25" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tooltip="github.com/iarahman25">
+              <ExternalLink size={24} />
             </a>
           </div>
         </div>

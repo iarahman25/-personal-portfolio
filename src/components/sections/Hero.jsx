@@ -14,7 +14,7 @@ const Hero = () => {
             frontend technologies. Passionate about clean code and great user experiences.
           </p>
           <div className="hero-actions">
-            <a href="/cv.txt" className="btn btn-primary" download>
+            <a href="/Abdur_Rahman_Resume_Download.pdf" className="btn btn-primary" download>
               <Download size={18} /> Download CV
             </a>
             <a href="#projects" className="btn btn-outline" onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}>
