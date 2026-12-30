@@ -162,4 +162,4 @@ MIT License
 **Abdur Rahman** — Full Stack Developer
 
 GitHub: [@iarahman25](https://github.com/iarahman25)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/yourusername)
+LinkedIn: [Abdur Rahman](https://linkedin.com/in/abdurrahmanfullstack)
